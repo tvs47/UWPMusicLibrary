@@ -9,6 +9,84 @@
     Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
 
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
 
+        <RelativePanel>
+            <Button Name="HamburgerButton"
+                    RelativePanel.AlignLeftWithPanel="True"
+                    Content="&#xE700;"
+                    FontFamily="Segoe MDL2 Assets"
+                    Height ="45"
+                    Width="45"
+                    Click="HamburgerButton_Click"
+                    />
+            <Button Name="BackButton"
+                    RelativePanel.RightOf="HamburgerButton"
+                    Content="&#xE0A6;"
+                    FontFamily="Segoe MDL2 Assets"
+                    Height="45"
+                    Width="45"
+                    Click="BackButton_Click"
+                    />
+        </RelativePanel>
+
+        <SplitView Name="SoundSplitView"
+                  DisplayMode="CompactOverlay"
+                  CompactPanelLength="50"
+                  OpenPanelLength="200"
+                  Grid.Row="1"
+        <SplitView.Pane>
+            <ListView Name="MenuItemsListView"
+                      IsItemClickEnabled="True"
+                      ItemsSource="{x:Bind menuItems}"
+                      ItemClick="MenuItemsListView_ItemClick"
+                      >
+
+                <ListView.ItemTemplate>
+                    <DataTemplate x:DataType="data:MenuItem">
+                        <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+                            <Image Source="{x:Bind IconFile}"
+                                   Height="45" Width="45"
+                                   Margin="-10,0,0,0"/>
+                            <TextBlock Text="{x:Bind Category}"
+                                       FontSize ="18" Margin ="10,10,0,0"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            </SplitView.Pane>
+                
+            <SplitView.Content>
+                <Grid Margin="10,0,0,0">
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Name="CategoryTextBlock"
+                               Text="All Music"
+                               FontSize="24"/>
+                    <GridView Name="Music Library"
+                              Grid.Row="1"
+                              IsItemClickEnabled="True"
+                              ItemsSource="{x:Bind music}"
+                              ItemClick="SoundGridView_ItemClick"
+                              >
+
+                        <GridView.ItemTemplate>
+                            <DataTemplate x:DataType="data:Sound">
+                                <Image Name="Cover Art"
+                                       Height="112" Width="101"
+                                       Source="{x:Bind ImageFile}"/>
+                            </DataTemplate>
+                        </GridView.ItemTemplate>
+                    </GridView>
+                    <MediaElement Name="SoundMedia" AutoPlay="True"/>
+                </Grid>
+                </SplitView.Content>
+        </SplitView>
     </Grid>
 </Page>
