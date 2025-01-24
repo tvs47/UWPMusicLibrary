@@ -83,10 +83,10 @@
                                     <TextBlock Text="Artist:" HorizontalTextAlignment="Right" Grid.Row="1"  Grid.Column="0" Margin="50,30,0,0"/>
                                     <TextBlock Text="{x:Bind Artist}" Grid.Row="1" Grid.Column="1" Margin="50,30,0,0"/>
 
-                                    <TextBlock Text="Duration:" HorizontalTextAlignment="Right" Grid.Row="2" Grid.Column="0" Margin="50,30,0,0"/>
+                                    <TextBlock Text="Duration in mins:" HorizontalTextAlignment="Right" Grid.Row="2" Grid.Column="0" Margin="50,30,0,0"/>
                                     <TextBlock Text="{x:Bind Duration}" Grid.Row="2" Grid.Column="1" Margin="50,30,0,0"/>
 
-                                    <Button Name="PlayButton" Content="Play"
+                                    <Button Name="PlayButton" HorizontalAlignment="Right" Content="Play"
                                             Margin="50,30,0,0"
                                             Grid.Row="3" Grid.Column="0" Height="40" Width="Auto" Click="PlayButton_Click"/>
 

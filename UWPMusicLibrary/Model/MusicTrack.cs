@@ -11,7 +11,7 @@ namespace UWPMusicLibrary.Model
     public enum MusicGenre
     {
         Instrumental,
-        KidsMusic,
+        Kids,
         Country
     }
 
@@ -39,16 +39,6 @@ namespace UWPMusicLibrary.Model
         [JsonPropertyName("trackfile")]
         public string TrackFile { get; set; }
 
-        public MusicTrack(string id, string title, string artist, string genre, float duration)
-        {
-            Id = id;
-            Title = title;
-            Artist = artist;
-            Genre = genre;
-            Duration = duration;
-            // ImageFile = imageloc;
-            // TrackFile = trackloc;
-        }
     }
 
 

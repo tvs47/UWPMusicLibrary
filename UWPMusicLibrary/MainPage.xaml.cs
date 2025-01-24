@@ -28,6 +28,7 @@ namespace UWPMusicLibrary
     {
         private ObservableCollection<MusicTrack> musicTracks = new ObservableCollection<MusicTrack>();
         private List<string> comboItems;
+        private string musicTrackBeingPlayed;
 
         public MainPage()
         {
@@ -36,7 +37,7 @@ namespace UWPMusicLibrary
 
             comboItems = new List<string>()
             {
-                "All",nameof(MusicGenre.Country), nameof(MusicGenre.KidsMusic), nameof(MusicGenre.Instrumental)
+                "All",nameof(MusicGenre.Country), nameof(MusicGenre.Kids), nameof(MusicGenre.Instrumental)
             };
             
         }
@@ -58,6 +59,7 @@ namespace UWPMusicLibrary
                 // Get the parent ListViewItem that contains the button
                 var track = (MusicTrack)button.DataContext;
                 Media.Source = new Uri(this.BaseUri, track.TrackFile);
+                musicTrackBeingPlayed = track.TrackFile;
                 Media.Play();
             }
         }
@@ -71,7 +73,7 @@ namespace UWPMusicLibrary
             {
                 var track = (MusicTrack)button.DataContext;
 
-                if (Media.CurrentState == MediaElementState.Playing)
+                if (Media.CurrentState == MediaElementState.Playing && musicTrackBeingPlayed.Equals(track.TrackFile))
                 {
                     Media.Pause();
                 }

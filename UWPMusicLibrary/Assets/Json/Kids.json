@@ -1,0 +1,20 @@
+[
+  {
+    "id": "k1",
+    "title": "Forest Friends",
+    "artist": "Shy Kids",
+    "genre": "kids",
+    "duration": 4.59,
+    "imagefile": "Assets/CoverImages/Kids/Forest Friends.PNG",
+    "trackfile": "Assets/MusicFiles/Kids/Forest Friends.mp3"
+  },
+  {
+    "id": "k2",
+    "title": "Rockets",
+    "artist": "Shy Kids",
+    "genre": "kids",
+    "duration": 5.32,
+    "imagefile": "Assets/CoverImages/Kids/Rockets.PNG",
+    "trackfile": "Assets/MusicFiles/Kids/Rockets.mp3"
+  }
+]

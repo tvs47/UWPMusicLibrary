@@ -142,6 +142,8 @@
     <Content Include="Assets\CoverImages\Instrumental\funkyflute.PNG" />
     <Content Include="Assets\CoverImages\Instrumental\KeepCalm.PNG" />
     <Content Include="Assets\CoverImages\Instrumental\PianoHarmony.PNG" />
+    <Content Include="Assets\CoverImages\Kids\Forest Friends.PNG" />
+    <Content Include="Assets\CoverImages\Kids\Rockets.PNG" />
     <Content Include="Assets\MusicFiles\Country\At Least We Have Each Other.mp3" />
     <Content Include="Assets\MusicFiles\Country\Blue Sunshine.mp3" />
     <Content Include="Assets\MusicFiles\Country\Daydreaming of The South.mp3" />
@@ -161,6 +163,8 @@
     <Content Include="Assets\MusicFiles\Instrumental\Piano Harmony.mp3">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Assets\MusicFiles\Kids\Forest Friends.mp3" />
+    <Content Include="Assets\MusicFiles\Kids\Rockets.mp3" />
     <Content Include="Properties\Default.rd.xml" />
   </ItemGroup>
   <ItemGroup>
@@ -181,12 +185,9 @@
       <Version>9.0.1</Version>
     </PackageReference>
   </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
-    <Folder Include="Assets\CoverImages\KidsMusic\" />
-    <Folder Include="Assets\MusicFiles\KidsMusic\" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Assets\Json\KidsMusic.json">
+    <Content Include="Assets\Json\Kids.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Assets\Json\Country.json">

@@ -4,7 +4,7 @@
     "title": "Emotions are alright with me",
     "artist": "Geb",
     "genre": "instrumental",
-    "duration": 2.00,
+    "duration": 3.08,
     "imagefile": "Assets/CoverImages/Instrumental/Emotions.PNG",
     "trackfile": "Assets/MusicFiles/Instrumental/Emotions Are Alright With Me.mp3"
   },
@@ -13,7 +13,7 @@
     "title": "Keep Calm",
     "artist": "Jahzarr",
     "genre": "instrumental",
-    "duration": 2.00,
+    "duration": 2.32,
     "imagefile": "Assets/CoverImages/Instrumental/KeepCalm.PNG",
     "trackfile": "Assets/MusicFiles/Instrumental/KeepCalm.mp3"
   },
@@ -31,7 +31,7 @@
     "title": "Funky Flute",
     "artist": "Lowtone Music",
     "genre": "instrumental",
-    "duration": 2.00,
+    "duration": 1.50,
     "imagefile": "Assets/CoverImages/Instrumental/funkyflute.PNG",
     "trackfile": "Assets/MusicFiles/Instrumental/Funky Flute.mp3"
   },
@@ -40,7 +40,7 @@
     "title": "Piano Harmony",
     "artist": "Universfield",
     "genre": "instrumental",
-    "duration": 2.00,
+    "duration": 1.36,
     "imagefile": "Assets/CoverImages/Instrumental/PianoHarmony.PNG",
     "trackfile": "Assets/MusicFiles/Instrumental/Piano Harmony.mp3"
   }
