@@ -182,8 +182,8 @@
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Assets\GenreIcons\" />
-    <Folder Include="Assets\MusicFiles\Pop\" />
+    <Folder Include="Assets\CoverImages\KidsMusic\" />
+    <Folder Include="Assets\MusicFiles\KidsMusic\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Assets\Json\KidsMusic.json">
@@ -195,9 +195,6 @@
     <Content Include="Assets\Json\Instrumental.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <None Include="Assets\Json\Pop.json">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
   </ItemGroup>
   <PropertyGroup Condition=" '$(VisualStudioVersion)' == '' or '$(VisualStudioVersion)' &lt; '14.0' ">
     <VisualStudioVersion>14.0</VisualStudioVersion>
