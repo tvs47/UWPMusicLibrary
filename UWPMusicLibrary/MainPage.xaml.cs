@@ -1,10 +1,14 @@
 ﻿using System;
+using System.Windows;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
+using UWPMusicLibrary.Model;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.Security.Cryptography.Core;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Windows.UI.Xaml.Controls.Primitives;
@@ -22,9 +26,58 @@ namespace UWPMusicLibrary
     /// </summary>
     public sealed partial class MainPage : Page
     {
+        private ObservableCollection<MusicTrack> musicTracks = new ObservableCollection<MusicTrack>();
+        private List<string> comboItems;
+
         public MainPage()
         {
             this.InitializeComponent();
+            MusicManager.GetAllMusic(musicTracks);
+
+            comboItems = new List<string>()
+            {
+                "All",nameof(MusicGenre.Country), nameof(MusicGenre.KidsMusic), nameof(MusicGenre.Instrumental)
+            };
+            
+        }
+
+        private void ComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            var genre = GenreComboBox.SelectedItem;
+            MusicManager.GetMusicByGenre(musicTracks, genre.ToString());
+        }
+
+        private void PlayButton_Click(object sender, RoutedEventArgs e)
+        {
+
+            // Get the button that was clicked
+            var button = sender as Button;
+
+            if (button != null)
+            {
+                // Get the parent ListViewItem that contains the button
+                var track = (MusicTrack)button.DataContext;
+                Media.Source = new Uri(this.BaseUri, track.TrackFile);
+                Media.Play();
+            }
+        }
+
+        private void PauseButton_Click(object sender, RoutedEventArgs e)
+        {
+            // Get the button that was clicked
+            var button = sender as Button;
+
+            if (button != null)
+            {
+                var track = (MusicTrack)button.DataContext;
+
+                if (Media.CurrentState == MediaElementState.Playing)
+                {
+                    Media.Pause();
+                }
+ 
+            }
+
         }
     }
 }

@@ -5,10 +5,105 @@
     xmlns:local="using:UWPMusicLibrary"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:data="using:UWPMusicLibrary.Model"
     mc:Ignorable="d"
     Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
 
     <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" MinHeight="118"/>
+            <RowDefinition Height="Auto" MinHeight="100"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Border Background="LightBlue" Padding="10">
+        <TextBlock HorizontalAlignment="Center" Margin="0,0,0,0"  FontWeight="Bold"  Text="MY MUSIC" VerticalAlignment="Top" Height="70" Width="330" FontSize="50" Foreground="Blue" />
+        </Border>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="1">
+
+            <TextBlock HorizontalAlignment="Center" Margin="100,0,10,0"  FontWeight="Bold"  Text="Filter by" VerticalAlignment="Stretch" Height="70" Width="330" FontSize="30" Foreground="Black" />
+
+            <ComboBox Name="GenreComboBox" HorizontalAlignment="Right" VerticalAlignment="Top" Width="200" Height="50" Margin="30,30,30,30" ItemsSource="{x:Bind comboItems}" 
+                      SelectionChanged="ComboBox_SelectionChanged">
+                <ComboBoxItem Content="All"/>
+                <ComboBoxItem Content="{x:Bind comboItems[0]}"/>
+                <ComboBoxItem Content="{x:Bind comboItems[1]}"/>
+                <ComboBoxItem Content="{x:Bind comboItems[2]}"/>
+            </ComboBox>
+
+        </StackPanel>
+
+
+
+        <ListView Name="TrackListView" 
+                  Grid.Row="2"
+                  ItemsSource="{x:Bind musicTracks}"
+                  >
+            <ListView.ItemTemplate>
+                <DataTemplate x:DataType="data:MusicTrack">
+                    <Frame Margin= "8"
+                           Padding="12">
+
+                        <RelativePanel>
+                            <Image Name="CoverImage"
+                                   Source="{x:Bind ImageFile}"
+                                   Height="250" Width="200"
+                                   RelativePanel.AlignLeftWithPanel="True"                                       
+                                   Margin="0,0,0,0"/>
+
+
+                            <StackPanel Orientation="Vertical"
+                                    RelativePanel.RightOf="CoverImage"
+                                    Background="LightGray"
+                                    Spacing="4"
+                                    RelativePanel.AlignHorizontalCenterWithPanel="True"
+                                    RelativePanel.AlignVerticalCenterWithPanel="True"
+                                    Width=" 1000"
+                                    Height="250"
+                                    Margin="120,0,75,0">
+
+
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
+
+                                    <TextBlock Text="Title:" HorizontalTextAlignment="Right" Grid.Row="0" Grid.Column="0" Margin="50,30,0,0"/>
+                                    <TextBlock Text="{x:Bind Title}"  Grid.Row="0" Grid.Column="1" Margin="50,30,0,0"/>
+
+                                    <TextBlock Text="Artist:" HorizontalTextAlignment="Right" Grid.Row="1"  Grid.Column="0" Margin="50,30,0,0"/>
+                                    <TextBlock Text="{x:Bind Artist}" Grid.Row="1" Grid.Column="1" Margin="50,30,0,0"/>
+
+                                    <TextBlock Text="Duration:" HorizontalTextAlignment="Right" Grid.Row="2" Grid.Column="0" Margin="50,30,0,0"/>
+                                    <TextBlock Text="{x:Bind Duration}" Grid.Row="2" Grid.Column="1" Margin="50,30,0,0"/>
+
+                                    <Button Name="PlayButton" Content="Play"
+                                            Margin="50,30,0,0"
+                                            Grid.Row="3" Grid.Column="0" Height="40" Width="Auto" Click="PlayButton_Click"/>
+
+                                    <Button Name="PauseButton" Content="Pause" Grid.Row="3"   Margin="50,30,0,0" Grid.Column="1" Height="40" Width="Auto" Click="PauseButton_Click"></Button>
+
+                                </Grid>
+                            </StackPanel>
+
+                        </RelativePanel>
+
+                    </Frame>
+
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <MediaElement Name="Media" HorizontalAlignment="Stretch"  VerticalAlignment="Stretch"  Stretch="Fill" />
 
     </Grid>
 </Page>

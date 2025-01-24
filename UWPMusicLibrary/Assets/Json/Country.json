@@ -1,0 +1,38 @@
+﻿[
+  {
+    "id": "c1",
+    "title": "At Least We Have Each Other",
+    "artist": "Southeast Engine",
+    "genre": "country",
+    "duration": 2.25,
+    "imagefile": "Assets/CoverImages/Country/AtleastWeHaveEachother.PNG",
+    "trackfile": "Assets/MusicFiles/Country/At Least We Have Each Other.mp3"
+  },
+  {
+    "id": "c2",
+    "title": "Blue Sunshine",
+    "artist": "Blue Giant",
+    "genre": "country",
+    "duration": 2.52,
+    "imagefile": "Assets/CoverImages/Country/BlueSunshine.PNG",
+    "trackfile": "Assets/MusicFiles/Country/Blue Sunshine.mp3"
+  },
+  {
+    "id": "c3",
+    "title": "Daydreaming of The South",
+    "artist": "Bryan Mathys",
+    "genre": "country",
+    "duration": 2.55,
+    "imagefile": "Assets/CoverImages/Country/DaydreamingOfTheSouth.PNG",
+    "trackfile": "Assets/MusicFiles/Country/Daydreaming of The South.mp3"
+  },
+  {
+    "id": "c4",
+    "title": "Real Slow",
+    "artist": "The Defibulators",
+    "genre":"country",
+    "duration": 4.59,
+    "imagefile": "Assets/CoverImages/Country/RealSlow.PNG",
+    "trackfile": "Assets/MusicFiles/Country/Real Slow.mp3"
+  }
+]

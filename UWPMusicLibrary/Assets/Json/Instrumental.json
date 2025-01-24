@@ -1,0 +1,47 @@
+[
+  {
+    "id": "i1",
+    "title": "Emotions are alright with me",
+    "artist": "Geb",
+    "genre": "instrumental",
+    "duration": 2.00,
+    "imagefile": "Assets/CoverImages/Instrumental/Emotions.PNG",
+    "trackfile": "Assets/MusicFiles/Instrumental/Emotions Are Alright With Me.mp3"
+  },
+  {
+    "id": "i2",
+    "title": "Keep Calm",
+    "artist": "Jahzarr",
+    "genre": "instrumental",
+    "duration": 2.00,
+    "imagefile": "Assets/CoverImages/Instrumental/KeepCalm.PNG",
+    "trackfile": "Assets/MusicFiles/Instrumental/KeepCalm.mp3"
+  },
+  {
+    "id": "i3",
+    "title": "Flute and Guitar",
+    "artist": "Joseph R.Lilore",
+    "genre": "instrumental",
+    "duration": 2.56,
+    "imagefile": "Assets/CoverImages/Instrumental/fluteandguitar.jpg",
+    "trackfile": "Assets/MusicFiles/Instrumental/Flute and Guitar.mp3"
+  },
+  {
+    "id": "i4",
+    "title": "Funky Flute",
+    "artist": "Lowtone Music",
+    "genre": "instrumental",
+    "duration": 2.00,
+    "imagefile": "Assets/CoverImages/Instrumental/funkyflute.PNG",
+    "trackfile": "Assets/MusicFiles/Instrumental/Funky Flute.mp3"
+  },
+  {
+    "id": "i5",
+    "title": "Piano Harmony",
+    "artist": "Universfield",
+    "genre": "instrumental",
+    "duration": 2.00,
+    "imagefile": "Assets/CoverImages/Instrumental/PianoHarmony.PNG",
+    "trackfile": "Assets/MusicFiles/Instrumental/Piano Harmony.mp3"
+  }
+]
